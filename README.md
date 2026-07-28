@@ -1,8 +1,8 @@
-# TalorData Google Play SERP Client
+# TalorData Google Play SERP API for Python
 
 [![TalorData Google Play SERP API](TalorData%20Google%20Play%20SERP.png)](https://talordata.com/?campaignid=hiy46bmdwF990Hqs&utm_source=Github29&utm_term=Github29)
 
-[TalorData](https://talordata.com/?campaignid=hiy46bmdwF990Hqs&utm_source=Github29&utm_term=Github29) SERP API helps you collect public data from Google Play Search, such as app titles, developers, ratings, prices, thumbnails, and ranking positions. Follow this Python tutorial to learn how to complete the task.
+[TalorData](https://talordata.com/?campaignid=hiy46bmdwF990Hqs&utm_source=Github29&utm_term=Github29) SERP API helps you retrieve structured Google Play search data through a Python workflow for ASO analysis, app market research, competitor tracking, and app intelligence applications. This recipe shows how to extract app titles, developers, ratings, and ranking positions and integrate app search data into dashboards, AI agents, data pipelines, and automation workflows.
 
 - [TalorData Google Play SERP](#talordata-google-play-serp)
   - [Prerequisites](#prerequisites)
